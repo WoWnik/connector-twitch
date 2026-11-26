@@ -1,4 +1,4 @@
-# @logto/connector-twitch
+# @wownikcompany/connector-twitch
 
 **Community-maintained**: A custom implementation of the Logto OAuth connector for Twitch authentication. Not an official Twitch product, but enables Logto to authenticate users via their Twitch accounts.
 
@@ -6,6 +6,7 @@ This connector enables Logto to authenticate users using their Twitch accounts, 
 
 ## How to install:
 
+[https://www.npmjs.com/package/@wownikcompany/connector-twitch](https://www.npmjs.com/package/@wownikcompany/connector-twitch)
 `npm run cli connector add @wownikcompany/connector-twitch`
 
 ## Important Note
@@ -47,7 +48,7 @@ First, register your application with Twitch:
    - **Application URL**: Your domain (e.g., `https://yourdomain.com`)
    - **Website**: Optional, for support contact
 4. Under **OAuth Options**, configure:
-   - Add redirect URIs (if needed): `https://yourdomain.com/auth/callback`
+   - Add redirect URIs (if needed): `https://yourdomain.com/callback`
 5. Click **Save Changes**
 6. Copy the generated **Client ID** and **Client Secret**
 
