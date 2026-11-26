@@ -7,6 +7,7 @@ This connector enables Logto to authenticate users using their Twitch accounts, 
 ## How to install:
 
 [https://www.npmjs.com/package/@wownikcompany/connector-twitch](https://www.npmjs.com/package/@wownikcompany/connector-twitch)
+
 `npm run cli connector add @wownikcompany/connector-twitch`
 
 ## Important Note
